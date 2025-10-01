@@ -18,7 +18,7 @@ import org.springframework.test.context.junit.jupiter.SpringJUnitConfig;
 
 
 @SpringJUnitConfig(classes = {TestConfig.class})
-@TestPropertySource("classpath:application.properties")
+@TestPropertySource("classpath:application-qa.properties")
 @Component
 public class TestPracticePage {
 

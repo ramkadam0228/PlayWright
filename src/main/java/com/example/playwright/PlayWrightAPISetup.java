@@ -9,12 +9,14 @@ import org.springframework.stereotype.Component;
 
 
 @Component
+@Configuration
 public class PlayWrightAPISetup {
 
     Playwright playwright;
     APIRequest apiRequest;
     APIRequestContext apiRequestContext;
 
+    @Bean
     public APIRequestContext apiSetUp() {
         playwright = Playwright.create();
         apiRequest = playwright.request();
